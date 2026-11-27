@@ -1,0 +1,42 @@
+[
+  {
+    "check": "order_id is unique",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "no missing delivery times after cleaning",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "delivery time within 5-180 min",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "distance above 0 km",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "ratings within 1-5",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "timestamps not in the future",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "raw missing delivery time under 15%",
+    "passed": true,
+    "detail": "9.2% missing"
+  },
+  {
+    "check": "rating coverage above 50%",
+    "passed": true,
+    "detail": "65% rated"
+  }
+]
